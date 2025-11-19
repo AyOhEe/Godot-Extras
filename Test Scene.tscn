@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dwqd3nqutpp6t" path="res://addons/Godot-Extras/Environments/SceneLight.tscn" id="1_ao6m5"]
 [ext_resource type="PackedScene" uid="uid://njve3qkkacgy" path="res://addons/Godot-Extras/Environments/WorldEnvironment.tscn" id="2_uu2tn"]
-[ext_resource type="PackedScene" path="res://addons/Godot-Extras/Axis Helper/Axis Helper.tscn" id="3_gs5nr"]
+[ext_resource type="PackedScene" uid="uid://ta178svgkj7b" path="res://addons/Godot-Extras/Axis Helper/Axis Helper.tscn" id="3_gs5nr"]
 
 [node name="Node3D" type="Node3D"]
 
