@@ -1,4 +1,4 @@
-[gd_resource type="Environment" load_steps=3 format=3 uid="uid://vtkujg76uwg2"]
+[gd_resource type="Environment" format=3 uid="uid://vtkujg76uwg2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_qd38j"]
 sky_top_color = Color(0.298039, 0.407843, 0.54902, 1)

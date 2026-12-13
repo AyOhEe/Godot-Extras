@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://ta178svgkj7b"]
+[gd_scene format=3 uid="uid://ta178svgkj7b"]
 
 [ext_resource type="Material" uid="uid://guwr5i6x1e1q" path="res://addons/Godot-Extras/Axis Helper/Axis Green.tres" id="1_cljue"]
 [ext_resource type="Material" uid="uid://bykj41rb3sdkm" path="res://addons/Godot-Extras/Axis Helper/Axis Blue.tres" id="2_e80fv"]
@@ -16,16 +16,16 @@ radius = 0.1
 material = ExtResource("3_abnao")
 radius = 0.1
 
-[node name="Axis Helper" type="Node3D"]
+[node name="Axis Helper" type="Node3D" unique_id=1943448888]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1506394958]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("CapsuleMesh_7j1bp")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1992587596]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 1)
 mesh = SubResource("CapsuleMesh_actsa")
 
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=601758802]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 1, 0, 0)
 mesh = SubResource("CapsuleMesh_fmxhu")
